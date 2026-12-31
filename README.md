@@ -1,4 +1,14 @@
-# UIC · Universal Intelligence Council 1.0.0
+# UIC 1.1.0-rc.1 · Candidata en evaluación
+
+[Protocolo y resultados](benchmark/README.md) · [Versión estable](https://github.com/EdwinCV2019/universal-intelligence-council/tree/36618379773f60f9124bd1c441c63bad101cdcef)
+
+Descarga el ZIP con esta rama seleccionada. Si ya utilizas UIC, prueba la candidata en un proyecto aislado sin otra copia activa. Los ejemplos son ilustrativos. Aún no se ha demostrado una mejora de calidad o consumo.
+
+## Claude Code · experimental
+
+Copia la carpeta completa `consejo` a `.claude/skills/consejo/` dentro del proyecto. El archivo debe quedar en `.claude/skills/consejo/SKILL.md`. Invoca `/consejo ayuda`. La cabecera exige invocación manual. En Codex la controla el archivo agents/openai.yaml. Comprueba ambos clientes antes de distribuir.
+
+# UIC · Universal Intelligence Council 
 
 [English](README.en.md) · [Licencia MIT](LICENSE) · [Pruebas](tests.md)
 
