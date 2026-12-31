@@ -1,7 +1,7 @@
 """Optional maintainer tool. Run from the repository root with Python 3."""
 from pathlib import Path
 from zipfile import ZipFile, ZipInfo
-root = Path("consejo-adaptive")
+root = Path("uic")
 files = {p: (root / p).read_bytes() for p in ("SKILL.md","references/profundidad.md")}
 for client in ("gemini", "claude-ai", "claude-code"):
     for name, data in files.items():
@@ -11,7 +11,7 @@ for client in ("gemini", "claude-ai", "claude-code"):
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_bytes(data)
 Path("dist").mkdir(exist_ok=True)
-archive = Path("dist/UIC-Adaptive-Gemini.zip")
+archive = Path("dist/UIC-v02-Gemini.zip")
 with ZipFile(archive, "w") as z:
     for name, data in files.items():
         z.writestr(ZipInfo(name), data)

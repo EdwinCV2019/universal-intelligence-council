@@ -3,7 +3,7 @@ Para una prueba rápida compara A y C en el caso 1. Para el piloto completo usa 
 
 - A. Sin skill, desactiva las variantes. 
 - B. Solo [Lite](https://github.com/EdwinCV2019/universal-intelligence-council/tree/8570fb49f58682706818dfafbb637a2757ed71b0). Debe estar disponible y seleccionada en un entorno separado. Si falta, registra pendiente. La estable no es Lite.
-- C. Selecciona consejo-adaptive. En ChatGPT antepón $consejo-adaptive y en Gemini selecciónala desde / o @.
+- C. Selecciona uic. En ChatGPT antepón $uic y en Gemini selecciónala desde / o @.
 - D. Sin skills, pega el bloque de [instrucciones breves](control.md) antes de la pregunta.
 
 Mezcla el orden de las cuatro condiciones por caso. Guarda la etiqueta de activación o el registro del cliente si está disponible. Registra ND si no se observa la activación, la consulta de profundidad o los tokens. No infieras uso por el estilo ni por lo que el modelo afirma. Excluye ejecuciones no verificables de conclusiones sobre activación o ahorro. Control adicional fuera del piloto: con Adaptive desactivada pide traducir una cita que la mencione y comprueba que no se active.

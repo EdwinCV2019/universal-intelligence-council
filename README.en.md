@@ -1,2 +1,2 @@
-# UIC Adaptive · candidate 2
-Upload only [this ZIP](dist/UIC-Adaptive-Gemini.zip?raw=true) in Gemini web under Customize → Skills → Create → Upload. Select consejo-adaptive with / or @. Disable it after use to avoid automatic selection. For local Codex place consejo-adaptive in .agents/skills. For Claude Code use ports/claude-code/consejo-adaptive inside .claude/skills. For Claude.ai archive the folder in ports/claude-ai. Runtime requires no extra API key. No verified savings. [Pilot](pruebas/README.md).
+# UIC v02 · candidate
+Upload only [this ZIP](dist/UIC-v02-Gemini.zip?raw=true) in Gemini web under Customize → Skills → Create → Upload. Select uic with / or @. Disable it after use to avoid automatic selection. For local Codex place uic in .agents/skills. For Claude Code use ports/claude-code/uic inside .claude/skills. For Claude.ai archive the folder in ports/claude-ai. Runtime requires no extra API key. No verified savings. [Pilot](pruebas/README.md).
