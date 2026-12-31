@@ -1,0 +1,13 @@
+interface:
+  display_name: UIC · Consejo universal
+  short_description: Evalúa decisiones con cinco perspectivas y riesgos
+  default_prompt: Usa $consejo para evaluar mi decisión y resumir qué podría cambiarla.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: false
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
