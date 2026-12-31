@@ -1,0 +1,6 @@
+interface:
+  display_name: "UIC Adaptive · Prueba"
+  short_description: "Evalúa alternativas, incertidumbre y riesgos"
+  default_prompt: "Usa $consejo-adaptive para evaluar mi decisión."
+policy:
+  allow_implicit_invocation: false

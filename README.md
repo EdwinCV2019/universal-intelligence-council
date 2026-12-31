@@ -1,19 +1,16 @@
-# UIC Adaptive · 1.1.0-adaptive.1
+# UIC Adaptive · candidata 2
+[ZIP para Gemini](dist/UIC-Adaptive-Gemini.zip?raw=true) · [Prueba guiada](pruebas/README.md) · [English](README.en.md) · [MIT](LICENSE)
 
-[Descargar ZIP para Gemini](dist/UIC-Adaptive-Gemini.zip?raw=true) · [English](README.en.md) · [MIT](LICENSE)
+Usa cinco perspectivas y consulta una referencia cuando la decisión lo justifica. Sin claves adicionales ni ejecutables en la distribución. No se ha medido el consumo. La carga selectiva depende del cliente.
 
-Candidata experimental. Cinco perspectivas en una pasada y una referencia de profundización para casos relevantes. Sin claves API adicionales ni ejecutables. El consumo depende del cliente. La activación y la carga selectiva requieren prueba en el modelo elegido.
+## Gemini personal
+En [Gemini web](https://gemini.google.com/) abre Personalizar → Skills → Crear → Subir. Selecciona solo UIC-Adaptive-Gemini.zip sin extraer. Guarda y selecciona consejo-adaptive con / o @ según la interfaz. Desactiva consejo al comparar. Para impedir el uso automático, desactiva también consejo-adaptive cuando termines. La instrucción de activación voluntaria no controla por sí sola al cliente. [Ayuda oficial](https://support.google.com/gemini/answer/17094296).
 
-## Gemini web o móvil
-1. Descarga solo **UIC-Adaptive-Gemini.zip** desde dist. Si GitHub abre la vista del archivo, usa Download raw file. No uses el ZIP de toda la rama.
-2. En Gemini abre Personalizar → Skills o Habilidades → Añadir o Crear → Subir. Selecciona el ZIP sin extraer. Revisa los dos archivos y guarda.
-3. En un chat escribe / o @ y selecciona consejo. Pide ayuda o escribe la consulta. Gemini puede seleccionar habilidades activas por contexto. Desactiva la habilidad para evitarlo y reactívala cuando la necesites.
-4. Para uso en un espacio dedicado, crea un Nuevo Gem en la web llamado UIC Adaptive y pega [este texto completo](ports/gemini/Gem.txt) en Instrucciones. Guarda y abre el Gem. Es autocontenido, por lo que no reduce la carga de instrucciones por módulos. Usa una sola alternativa por prueba.
+## ChatGPT y Codex
+Si ya aparece UIC Adaptive en tus skills, selecciona esa entrada o escribe `$consejo-adaptive ayuda`. Para Codex local copia consejo-adaptive a .agents/skills/consejo-adaptive. La estable conserva el nombre consejo. No instales dos copias con el mismo nombre.
 
-[Guía de Google](https://support.google.com/gemini/answer/17094296) · [Gems](https://support.google.com/gemini/answer/15146780)
+## Claude
+Para Claude Code copia ports/claude-code/consejo-adaptive dentro de .claude/skills y usa /consejo-adaptive. Para Claude.ai comprime la carpeta consejo-adaptive de ports/claude-ai y súbela si tu cuenta admite skills.
 
-## Otros clientes
-Copia solo una variante en un proyecto limpio. Codex usa consejo en `.agents/skills/consejo` y `$consejo`. Claude Code usa ports/claude-code/consejo en `.claude/skills/consejo` y `/consejo`. Para Claude.ai comprime solo la carpeta consejo de ports/claude-ai. En todos los casos conserva references. No reemplaces la estable hasta validar.
-
-## Verificación
-Revisados cabeceras, referencia y contenido del ZIP. Los clientes no se han probado. No hay ahorro medido. Para comparar, usa sesiones nuevas sin otras variantes y registra modelo, activación, calidad y consumo disponible. No compartas datos privados.
+## Mantenimiento
+Edita solo los Markdown de consejo-adaptive. Desde la raíz ejecuta python3 tools/build.py para regenerar las copias y el ZIP. Python solo se usa al preparar distribuciones. Las pruebas se mantienen fuera de la skill. No subas datos privados ni respuestas personales a este repositorio público.

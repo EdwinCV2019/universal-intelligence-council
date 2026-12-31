@@ -1,4 +1,2 @@
-# UIC Adaptive · experimental
-Download only [the Gemini ZIP](dist/UIC-Adaptive-Gemini.zip?raw=true). In Gemini open Customize → Skills → Add or Create → Upload. Save and select consejo with / or @. Enabled skills may run automatically. For a dedicated Gem paste [the standalone instructions](ports/gemini/Gem.txt) into a new Gem instead.
-
-Codex uses the root consejo folder at .agents/skills/consejo. Claude Code uses ports/claude-code/consejo at .claude/skills/consejo. For Claude.ai archive only ports/claude-ai/consejo as a folder. Preserve references. No additional API keys. No live client tests or measured savings.
+# UIC Adaptive · candidate 2
+Upload only [this ZIP](dist/UIC-Adaptive-Gemini.zip?raw=true) in Gemini web under Customize → Skills → Create → Upload. Select consejo-adaptive with / or @. Disable it after use to avoid automatic selection. For local Codex place consejo-adaptive in .agents/skills. For Claude Code use ports/claude-code/consejo-adaptive inside .claude/skills. For Claude.ai archive the folder in ports/claude-ai. Runtime requires no extra API key. No verified savings. [Pilot](pruebas/README.md).
