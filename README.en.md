@@ -1,4 +1,14 @@
-# Universal Intelligence Council 1.0.0
+# UIC 1.1.0-rc.1 · Evaluation candidate
+
+[Benchmark](benchmark/README.md) · [Stable release](https://github.com/EdwinCV2019/universal-intelligence-council/tree/36618379773f60f9124bd1c441c63bad101cdcef)
+
+Download the ZIP from this branch. Use a clean project without another active copy. Quality and token savings remain unmeasured.
+
+## Claude Code · experimental
+
+Copy the full consejo folder into the project at `.claude/skills/consejo/`. Check for SKILL.md there and invoke `/consejo ayuda in English`. Manual invocation is configured in frontmatter for Claude Code and agents/openai.yaml for Codex. Client testing is pending.
+
+# Universal Intelligence Council 
 
 [Español](README.md) · [MIT](LICENSE) · [Checks](tests.md)
 
