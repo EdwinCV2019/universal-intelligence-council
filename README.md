@@ -1,38 +1,19 @@
-# UIC · Universal Intelligence Council 1.0.0
+# UIC Adaptive · 1.1.0-adaptive.1
 
-[English](README.en.md) · [Licencia MIT](LICENSE) · [Pruebas](tests.md)
+[Descargar ZIP para Gemini](dist/UIC-Adaptive-Gemini.zip?raw=true) · [English](README.en.md) · [MIT](LICENSE)
 
-UIC ayuda a decidir entre alternativas. Entrega primero una conclusión, indica qué evidencia la respalda y cierra con los supuestos capaces de cambiarla.
+Candidata experimental. Cinco perspectivas en una pasada y una referencia de profundización para casos relevantes. Sin claves API adicionales ni ejecutables. El consumo depende del cliente. La activación y la carga selectiva requieren prueba en el modelo elegido.
 
-## Instalación en Codex
+## Gemini web o móvil
+1. Descarga solo **UIC-Adaptive-Gemini.zip** desde dist. Si GitHub abre la vista del archivo, usa Download raw file. No uses el ZIP de toda la rama.
+2. En Gemini abre Personalizar → Skills o Habilidades → Añadir o Crear → Subir. Selecciona el ZIP sin extraer. Revisa los dos archivos y guarda.
+3. En un chat escribe / o @ y selecciona consejo. Pide ayuda o escribe la consulta. Gemini puede seleccionar habilidades activas por contexto. Desactiva la habilidad para evitarlo y reactívala cuando la necesites.
+4. Para uso en un espacio dedicado, crea un Nuevo Gem en la web llamado UIC Adaptive y pega [este texto completo](ports/gemini/Gem.txt) en Instrucciones. Guarda y abre el Gem. Es autocontenido, por lo que no reduce la carga de instrucciones por módulos. Usa una sola alternativa por prueba.
 
-1. En GitHub selecciona **Code → Download ZIP** y extrae el archivo.
-2. Copia la carpeta completa `consejo` dentro de `%USERPROFILE%\.agents\skills\` en Windows o `~/.agents/skills/` en macOS y Linux. Crea las carpetas si faltan. Para limitar el uso a un proyecto, utiliza `.agents/skills/` en la raíz del proyecto.
-3. Comprueba que la ruta termine en `skills/consejo/SKILL.md`. Conserva las subcarpetas. Abre una sesión de Codex y escribe `$consejo ayuda`.
+[Guía de Google](https://support.google.com/gemini/answer/17094296) · [Gems](https://support.google.com/gemini/answer/15146780)
 
-Para actualizar, guarda tus cambios locales antes de reemplazar la carpeta. Para desinstalar, retira únicamente la carpeta consejo de esa ubicación.
+## Otros clientes
+Copia solo una variante en un proyecto limpio. Codex usa consejo en `.agents/skills/consejo` y `$consejo`. Claude Code usa ports/claude-code/consejo en `.claude/skills/consejo` y `/consejo`. Para Claude.ai comprime solo la carpeta consejo de ports/claude-ai. En todos los casos conserva references. No reemplaces la estable hasta validar.
 
-## Ejemplo
-
-> $consejo comparar ¿Me conviene pagar 120 al año o 12 al mes si lo usaré entre 6 y 11 meses?
-
-La opción mensual cuesta menos hasta el mes 9. A los 10 meses empatan. El plan anual ahorra 12 si se usa 11 meses. La duración y la posibilidad de cancelar determinan el resultado.
-
-## Modos
-
-| Invocación después de $consejo | Uso |
-|---|---|
-| Sin modo | Ajustar profundidad a la decisión |
-| eco | Obtener una respuesta breve |
-| comparar | Evaluar opciones con los mismos criterios |
-| auditar o segunda-opinion | Revisar una propuesta |
-| actualizar o ampliar | Incorporar cambios o profundizar en un punto |
-| riesgos o supuestos | Examinar pérdidas y sensibilidad |
-| profundo o exhaustivo | Contrastar escenarios y evidencia |
-| ayuda | Mostrar usos |
-
-## Alcance y privacidad
-
-Las cinco perspectivas son crítica, primeros principios, expansión, observación externa y ejecución. Se integran en una respuesta por defecto. El consejo incorpora especialidades solo cuando aportan información decisiva. Los perfiles simulados no equivalen a expertos independientes.
-
-Sin claves API adicionales, scripts ni telemetría propia. El servicio anfitrión determina permisos, tratamiento de datos y consumo. No hay ahorro de tokens garantizado. Evita incluir secretos. Verifica decisiones de alto impacto con profesionales. La instalación en Claude Code queda pendiente de validación.
+## Verificación
+Revisados cabeceras, referencia y contenido del ZIP. Los clientes no se han probado. No hay ahorro medido. Para comparar, usa sesiones nuevas sin otras variantes y registra modelo, activación, calidad y consumo disponible. No compartas datos privados.

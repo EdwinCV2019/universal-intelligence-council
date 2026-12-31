@@ -1,5 +1,3 @@
-# 1.0.0 · 2026-12-31
+# 1.1.0-adaptive.1
 
-Primera versión. Cinco perspectivas, especialización selectiva, resumen ejecutivo y sensibilidad.
-
-Initial release. Five perspectives, selective specialization, executive summary and sensitivity analysis.
+Núcleo compacto, profundización condicional, controles de privacidad y distribución nativa para Gemini más una alternativa como Gem. Candidata sin fusionar.
