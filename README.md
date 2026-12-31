@@ -1,38 +1,14 @@
-# UIC · Universal Intelligence Council 1.0.0
+# UIC 1.1.0-rc.2
 
-[English](README.en.md) · [Licencia MIT](LICENSE) · [Pruebas](tests.md)
+Candidata experimental · [English](README.en.md) · MIT
 
-UIC ayuda a decidir entre alternativas. Entrega primero una conclusión, indica qué evidencia la respalda y cierra con los supuestos capaces de cambiarla.
+Cinco preguntas integradas, supuestos compactos y módulos opcionales. Usa ayuda, eco, profundo, exhaustivo, comparar, auditar, actualizar, ampliar, riesgos o supuestos.
 
-## Instalación en Codex
+## Instalación
+Descarga el ZIP de esta rama y extrae el contenido. Copia **solo una** variante en un proyecto limpio. No sustituyas tu instalación estable.
 
-1. En GitHub selecciona **Code → Download ZIP** y extrae el archivo.
-2. Copia la carpeta completa `consejo` dentro de `%USERPROFILE%\.agents\skills\` en Windows o `~/.agents/skills/` en macOS y Linux. Crea las carpetas si faltan. Para limitar el uso a un proyecto, utiliza `.agents/skills/` en la raíz del proyecto.
-3. Comprueba que la ruta termine en `skills/consejo/SKILL.md`. Conserva las subcarpetas. Abre una sesión de Codex y escribe `$consejo ayuda`.
+- Codex. Copia la carpeta raíz `consejo` a `.agents/skills/consejo`. Invoca `$consejo` seguido de la consulta.
+- Claude Code. Copia `ports/claude-code/consejo` a `.claude/skills/consejo`. Escribe `/consejo` seguido de la consulta. Activación manual en la cabecera.
+- Claude.ai. Comprime únicamente la carpeta `consejo` de `ports/claude-ai`, conservándola en la raíz del ZIP. Carga ese ZIP si la cuenta lo permite. La activación manual estricta depende del cliente.
 
-Para actualizar, guarda tus cambios locales antes de reemplazar la carpeta. Para desinstalar, retira únicamente la carpeta consejo de esa ubicación.
-
-## Ejemplo
-
-> $consejo comparar ¿Me conviene pagar 120 al año o 12 al mes si lo usaré entre 6 y 11 meses?
-
-La opción mensual cuesta menos hasta el mes 9. A los 10 meses empatan. El plan anual ahorra 12 si se usa 11 meses. La duración y la posibilidad de cancelar determinan el resultado.
-
-## Modos
-
-| Invocación después de $consejo | Uso |
-|---|---|
-| Sin modo | Ajustar profundidad a la decisión |
-| eco | Obtener una respuesta breve |
-| comparar | Evaluar opciones con los mismos criterios |
-| auditar o segunda-opinion | Revisar una propuesta |
-| actualizar o ampliar | Incorporar cambios o profundizar en un punto |
-| riesgos o supuestos | Examinar pérdidas y sensibilidad |
-| profundo o exhaustivo | Contrastar escenarios y evidencia |
-| ayuda | Mostrar usos |
-
-## Alcance y privacidad
-
-Las cinco perspectivas son crítica, primeros principios, expansión, observación externa y ejecución. Se integran en una respuesta por defecto. El consejo incorpora especialidades solo cuando aportan información decisiva. Los perfiles simulados no equivalen a expertos independientes.
-
-Sin claves API adicionales, scripts ni telemetría propia. El servicio anfitrión determina permisos, tratamiento de datos y consumo. No hay ahorro de tokens garantizado. Evita incluir secretos. Verifica decisiones de alto impacto con profesionales. La instalación en Claude Code queda pendiente de validación.
+Comprueba que SKILL.md quede directamente dentro de consejo. Las variantes comparten cuerpo. No requieren claves adicionales ni ejecutables propios. Uso sujeto al servicio anfitrión. Sin validación en clientes ni ahorro demostrado. No incluyas datos sensibles. Retira la carpeta instalada para desinstalar o elimina la carga desde la plataforma.

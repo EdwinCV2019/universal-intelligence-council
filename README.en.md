@@ -1,23 +1,5 @@
-# Universal Intelligence Council 1.0.0
+# UIC 1.1.0-rc.2
 
-[Español](README.md) · [MIT](LICENSE) · [Checks](tests.md)
+Experimental full candidate with optional references. MIT. Client compatibility and token savings remain unverified.
 
-UIC compares alternatives, leads with a recommendation and closes with assumptions that could reverse it. It combines five perspectives in one response by default. A critic, a first-principles thinker, an expansionist, an outsider and an executor examine the decision. Specialist perspectives are added when relevant. These are simulated viewpoints, not independent votes.
-
-## Install in Codex
-
-1. Select **Code → Download ZIP** on GitHub and extract the archive.
-2. Copy the entire `consejo` folder into `%USERPROFILE%\.agents\skills\` on Windows or `~/.agents/skills/` on macOS and Linux. Create missing directories. For project use only, choose `.agents/skills/` in the project root.
-3. Check for `skills/consejo/SKILL.md` and its sibling directories. Open a Codex session and enter `$consejo ayuda in English`.
-
-Back up local edits before replacing the folder. Remove only the installed consejo folder to uninstall.
-
-## Try it
-
-> $consejo comparar Should I pay 120 annually or 12 monthly for 6 to 11 months of use? Answer in English.
-
-Monthly payments cost less for up to nine months. At ten months the plans tie. Check cancellation terms before choosing.
-
-Use automatic mode by default. Add `eco` for brevity, `profundo` or `exhaustivo` for deeper review, `auditar` or `segunda-opinion` for audits, `riesgos` or `supuestos` for sensitivity, and `actualizar` or `ampliar` for follow-ups.
-
-No extra API key, scripts or built-in telemetry. Host limits, permissions and data policies apply. Token savings are unmeasured. Keep secrets out of prompts and seek qualified review for high-impact decisions. Claude Code installation remains unverified.
+Extract this branch and install only one variant in a clean project. Codex uses root consejo at `.agents/skills/consejo` with `$consejo`. Claude Code uses ports/claude-code/consejo at `.claude/skills/consejo` with `/consejo`. For Claude.ai zip only the consejo directory inside ports/claude-ai, keeping the directory at archive root. Manual-only activation depends on the host. No additional API keys or bundled executables. Avoid sensitive inputs. Remove the installed folder or uploaded skill to uninstall.

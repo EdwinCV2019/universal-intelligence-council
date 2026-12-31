@@ -1,0 +1,6 @@
+# Profundidad y especialistas
+Selecciona solo preguntas que puedan cambiar el resultado. Finanzas revisa liquidez y umbrales. Mercado valida muestra y conversión. Psicología distingue intención y conducta. Estrategia compara esperar o pilotar. Operaciones evalúa capacidad. Jurídico comprueba jurisdicción y vigencia. Auditoría examina fallos conjuntos. Verificación rastrea fuentes originales. Seguridad revisa permisos. IA examina errores y supervisión. En otros campos define disciplina, evidencia requerida y límites.
+
+Ante alto impacto o en profundo revisa reversibilidad, sesgo de confirmación, costos hundidos y consecuencias de actuar o esperar. Imagina una causa plausible de fracaso, señal temprana y mitigación. Para salud, seguridad, finanzas o derecho prioriza urgencia y revisión profesional pertinente. No demores una medida urgente por el formato.
+
+En exhaustivo añade contraste de fuentes independientes, escenario adverso combinado y una revisión del veredicto. Identifica el dato que más reduce incertidumbre. No repitas rondas sin nueva evidencia. Agentes separados solo si el usuario lo pide, están permitidos y aportan valor. Comparte datos mínimos y recoge evaluaciones antes del contraste.
